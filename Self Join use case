@@ -1,0 +1,11 @@
+SELECT
+    E.employee_name AS Employee,
+    M.employee_name AS Manager
+FROM
+    Employees E -- E is the subordinate
+LEFT JOIN
+    Employees M -- M is the supervisor
+ON
+    E.manager_id = M.employee_id -- Link the employee's manager ID to the manager's employee ID
+ORDER BY
+    E.employee_name;
